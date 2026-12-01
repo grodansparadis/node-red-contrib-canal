@@ -7,8 +7,14 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+- No changes since the last release.
+
+## v1.0.21 - 2026-12-01
+
+- Dependencies updated to node-canal ^1.0.17 and node-vscp ^1.3.1.
+- Excluded local .codacy config from the npm package and git.
 - Removed unused vulnerable lodash dependency.
+- Updated dependencies.
 
 ## v1.0.20 - 2026-01-27
-
 - Updated dependencies (99f997d)

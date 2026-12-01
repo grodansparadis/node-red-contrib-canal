@@ -5,3 +5,4 @@
 .vscode
 node-red-contrib-canal
 .travis.yml
+.codacy/
