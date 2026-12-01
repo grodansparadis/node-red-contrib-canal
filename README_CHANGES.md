@@ -7,7 +7,7 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
-- No changes since the last release.
+- Removed unused vulnerable lodash dependency.
 
 ## v1.0.20 - 2026-01-27
 
