@@ -121,17 +121,24 @@
         </dd>
         <dd>
 <pre>
-{   "vscpHead":0,
-    "vscpObId":0,
-    "vscpClass":10,
-    "vscpType":6,
-    "vscpGuid":"ff:ee:dd:cc:bb:aa:99:88:77:66:55:44:33:22:11:00",
-    "vscpTimeStamp":1234567,
-    "vscpDateTime":"2018-03-03T12:01:40Z",
-    "vscpData":[1,2,3,4],
-}  
-</pre>             
-        </dd>    
+{
+    "head": 0,
+    "obid": 0,
+    "timestamp_ns": "0x18ed18e5c3aa6f00",
+    "class": 10,
+    "type": 6,
+    "guid": "ff:ee:dd:cc:bb:aa:99:88:77:66:55:44:33:22:11:00",
+    "data": [1,2,3,4]
+}
+</pre>
+        </dd>
+        <dd>
+            The event can also be a JSON string or a VSCP event string. The legacy
+            key names (<b>vscpHead</b>, <b>vscpObId</b>, <b>vscpClass</b>, <b>vscpType</b>,
+            <b>vscpGuid</b>, <b>vscpData</b>) and the legacy time (<b>vscpDateTime</b>
+            plus the microsecond <b>vscpTimeStamp</b>) are also accepted. The time is
+            not sent on the CAN bus.
+        </dd>
     </dl>
 
     <h3>Outputs</h3>
@@ -165,16 +172,23 @@
     </dd>
     <dd>    
 <pre>
-{   "vscpHead":0,
-    "vscpObId":0,
-    "vscpClass":10,
-    "vscpType":6,
-    "vscpGuid":"ff:ee:dd:cc:bb:aa:99:88:77:66:55:44:33:22:11:00",
-    "vscpTimeStamp":1234567,
-    "vscpDateTime":"2018-03-03T12:01:40Z",
-    "vscpData":[1,2,3,4],
- }  
-</pre>             
+{
+    "head": 0,
+    "obid": 0,
+    "timestamp_ns": "0x12d687",
+    "class": 10,
+    "type": 6,
+    "guid": "00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:0a",
+    "data": [1,2,3,4]
+}
+</pre>
+    </dd>
+    <dd>
+        The payload is a <code>vscp.Event</code> from node-vscp and serializes to the
+        JSON above. Its fields can be read as <b>class</b>/<b>type</b> (or the legacy
+        <b>vscpClass</b>/<b>vscpType</b>). <b>timestamp_ns</b> holds the CANAL driver
+        timestamp in nanoseconds (the driver's microsecond timestamp x 1000) as a
+        hex string.
     </dd>         
     </ol>
 </script>

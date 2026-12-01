@@ -9,6 +9,13 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 - No changes since the last release.
 
+## v1.0.22 - 2026-12-01
+
+- Help text shows the VSCP JSON event schema for VSCP input and output.
+- node-vscp ^1.3.3: VSCP events in JSON string form are accepted as input
+  (they failed in `setFromString()`), and output events serialize to the VSCP
+  JSON event schema with `timestamp_ns` as a hex string.
+
 ## v1.0.21 - 2026-12-01
 
 - Dependencies updated to node-canal ^1.0.17 and node-vscp ^1.3.1.
