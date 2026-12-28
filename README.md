@@ -2,6 +2,8 @@
 
 ![VSCP-LOGO](https://vscp.org/images/logo_100.png)
 
+**Documentation:** <https://docs.vscp.org/>
+
 
 
 This is a node that interface a CANAL driver.
