@@ -25,10 +25,22 @@ You always send and receive CAN messages through a CANAL interface. This is just
 Install with
 
 ```bash
-npm install node-contrib-vscp-canal
+npm install node-red-contrib-canal
 ```
 
 or install from the node-red user interface.
+
+The nodes use [node-canal](https://www.npmjs.com/package/node-canal), which
+builds a native module when it is installed. Newer npm versions block install
+scripts that are not approved and only print a warning
+(`install scripts blocked`); the nodes then fail to load. In the node-red
+folder (normally `~/.node-red`), approve node-canal and rebuild, then restart
+node-red:
+
+```bash
+npm install-scripts approve node-canal
+npm rebuild
+```
 
 ## Usage
 

@@ -1,6 +1,6 @@
 {
   "name": "node-red-contrib-canal",
-  "version": "1.0.22",
+  "version": "1.0.23",
   "description": "CANAL (CAN abstraction error) interface node for node-red",
   "main": "index.js",
   "scripts": {
@@ -43,6 +43,5 @@
     "util": ">=0.12.5"
   },
   "@comment devDependencies": "Moved to devdeps.txt",
-  "devDependencies": {
-  }
+  "devDependencies": {}
 }
